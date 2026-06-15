@@ -1,0 +1,9 @@
+[
+    {
+        "expense_id": 1,
+        "amount": 250.0,
+        "category": "Foof",
+        "description": "Pizza",
+        "date": "2026-06-05"
+    }
+]
